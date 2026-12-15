@@ -1,6 +1,6 @@
 # nookjunk.com
 
-Web de nookjunk (el taller digital de NookThink) en HTML, publicada en GitHub Pages con dominio propio. Sin compilar: se sube tal cual.
+Web de nookjunk (el taller digital de NookThink) en HTML, publicada en GitHub Pages en https://www.nookjunk.com (nookjunk.com redirige a www; DNS en Squarespace). Sin compilar: se sube tal cual.
 
 - `index.html`: portada de NookJunk (lista de apps)
 - `tematic/`: página de la app Tematic
